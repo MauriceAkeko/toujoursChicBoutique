@@ -13,17 +13,57 @@
   "depotValidation": 2000,
   "delaiLivraison": "48 h",
   "paiements": [
-    { "nom": "Wave", "numero": "05 66 28 73 24" },
-    { "nom": "Orange Money", "numero": "07 77 15 32 75" }
+    {
+      "nom": "Wave",
+      "numero": "05 66 28 73 24"
+    },
+    {
+      "nom": "Orange Money",
+      "numero": "07 77 15 32 75"
+    }
   ],
-  "livraisonModes": ["Livreur", "Yango"],
+  "livraisonModes": [
+    "Livreur",
+    "Yango"
+  ],
   "zones": [
-    { "nom": "Abidjan (autres communes)", "frais": 1500 },
-    { "nom": "Songon", "frais": 2000 },
-    { "nom": "Bingerville", "frais": 2000 },
-    { "nom": "Anyama", "frais": 2000 },
-    { "nom": "Ebimpé", "frais": 2000 },
-    { "nom": "Grand-Bassam", "frais": 2500 }
+    {
+      "nom": "Abidjan (autres communes)",
+      "frais": 1500
+    },
+    {
+      "nom": "Songon",
+      "frais": 2000
+    },
+    {
+      "nom": "Bingerville",
+      "frais": 2000
+    },
+    {
+      "nom": "Anyama",
+      "frais": 2000
+    },
+    {
+      "nom": "Ebimpé",
+      "frais": 2000
+    },
+    {
+      "nom": "Grand-Bassam",
+      "frais": 2500
+    }
   ],
-  "categories": ["Robes", "Ensembles", "Hauts", "Jupes & pantalons", "Accessoires"]
+  "categories": [
+    "Ensembles",
+    "Hauts"
+  ],
+  "depotDeduit": true,
+  "offres": [
+    {
+      "id": "lot-hauts",
+      "libelle": "3 hauts pour 10 000 FCFA",
+      "quantite": 3,
+      "prixLot": 10000
+    }
+  ],
+  "mentionsLegales": ""
 }

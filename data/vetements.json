@@ -1,1 +1,244 @@
-[]
+[
+  {
+    "id": "ensemble-flammes-fuchsia",
+    "nom": "Ensemble haut flammes et pantalon fuchsia",
+    "categorie": "Ensembles",
+    "prix": 10000,
+    "description": "Haut à manches longues évasées, pantalon large fuchsia.",
+    "images": [
+      "/products/ensemble-flammes-fuchsia-1.webp"
+    ],
+    "tailles": [],
+    "couleurs": [],
+    "disponible": true
+  },
+  {
+    "id": "ensemble-flammes-orange",
+    "nom": "Ensemble haut flammes et pantalon orange",
+    "categorie": "Ensembles",
+    "prix": 10000,
+    "description": "Haut à manches longues évasées, pantalon large orange.",
+    "images": [
+      "/products/ensemble-flammes-orange-1.webp"
+    ],
+    "tailles": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "couleurs": [],
+    "disponible": true
+  },
+  {
+    "id": "ensemble-olive",
+    "nom": "Ensemble haut vert et pantalon large olive",
+    "categorie": "Ensembles",
+    "prix": 10000,
+    "description": "Haut à motif flammes vertes, pantalon large olive.",
+    "images": [
+      "/products/ensemble-olive-1.webp"
+    ],
+    "tailles": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "couleurs": [],
+    "disponible": true
+  },
+  {
+    "id": "ensemble-terracotta",
+    "nom": "Ensemble chemise nouée et pantalon terracotta",
+    "categorie": "Ensembles",
+    "prix": 10000,
+    "description": "Chemise à col noué, pantalon large terracotta.",
+    "images": [
+      "/products/ensemble-terracotta-1.webp"
+    ],
+    "tailles": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "couleurs": [],
+    "disponible": true
+  },
+  {
+    "id": "ensemble-leopard-dore",
+    "nom": "Ensemble robe léopard doré et voile noir",
+    "categorie": "Ensembles",
+    "prix": 10000,
+    "description": "Robe col licou imprimé léopard doré, voile noir et foulard assortis.",
+    "images": [
+      "/products/ensemble-leopard-dore-1.webp",
+      "/products/ensemble-leopard-dore-2.webp"
+    ],
+    "tailles": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "couleurs": [],
+    "disponible": true
+  },
+  {
+    "id": "ensemble-volants-blanc",
+    "nom": "Ensemble haut à volants et pantalon blanc",
+    "categorie": "Ensembles",
+    "prix": 9000,
+    "description": "Haut épaules dénudées à volants, pantalon blanc.",
+    "images": [
+      "/products/ensemble-volants-blanc-1.webp"
+    ],
+    "tailles": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "couleurs": [],
+    "disponible": true
+  },
+  {
+    "id": "top-leopard",
+    "nom": "Haut léopard manches longues",
+    "categorie": "Hauts",
+    "prix": 3000,
+    "description": "Haut à imprimé léopard et manches longues.",
+    "images": [
+      "/products/top-leopard-1.webp",
+      "/products/top-leopard-2.webp"
+    ],
+    "tailles": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "couleurs": [],
+    "disponible": true
+  },
+  {
+    "id": "top-flammes-orange",
+    "nom": "Haut flammes orange",
+    "categorie": "Hauts",
+    "prix": 3500,
+    "offre": "lot-hauts",
+    "description": "Haut à motif flammes, manches évasées avec revers orange.",
+    "images": [
+      "/products/top-flammes-orange-1.webp"
+    ],
+    "tailles": [],
+    "couleurs": [],
+    "disponible": true
+  },
+  {
+    "id": "top-flammes-bordeaux",
+    "nom": "Haut flammes bordeaux",
+    "categorie": "Hauts",
+    "prix": 3500,
+    "offre": "lot-hauts",
+    "description": "Haut à motif flammes, manches évasées avec revers rose.",
+    "images": [
+      "/products/top-flammes-bordeaux-1.webp"
+    ],
+    "tailles": [],
+    "couleurs": [],
+    "disponible": true
+  },
+  {
+    "id": "top-flammes-bleu",
+    "nom": "Haut flammes bleu et or",
+    "categorie": "Hauts",
+    "prix": 3500,
+    "offre": "lot-hauts",
+    "description": "Haut à motif flammes bleu et or, revers bleu roi.",
+    "images": [
+      "/products/top-flammes-bleu-1.webp"
+    ],
+    "tailles": [],
+    "couleurs": [],
+    "disponible": true
+  },
+  {
+    "id": "top-flammes-vert",
+    "nom": "Haut flammes vert",
+    "categorie": "Hauts",
+    "prix": 3500,
+    "offre": "lot-hauts",
+    "description": "Haut à motif flammes vertes, revers vert anis.",
+    "images": [
+      "/products/top-flammes-vert-1.webp"
+    ],
+    "tailles": [],
+    "couleurs": [],
+    "disponible": true
+  },
+  {
+    "id": "top-fleuri-licou",
+    "nom": "Haut fleuri col licou",
+    "categorie": "Hauts",
+    "prix": 3500,
+    "offre": "lot-hauts",
+    "description": "Haut fleuri à col licou noué, dos ouvert.",
+    "images": [
+      "/products/top-fleuri-licou-1.webp",
+      "/products/top-fleuri-licou-2.webp"
+    ],
+    "tailles": [],
+    "couleurs": [],
+    "disponible": true
+  },
+  {
+    "id": "top-asymetrique-noir-blanc",
+    "nom": "Haut asymétrique feuilles noir et blanc",
+    "categorie": "Hauts",
+    "prix": 3500,
+    "offre": "lot-hauts",
+    "description": "Haut une épaule à motif feuilles, avec capuche.",
+    "images": [
+      "/products/top-asymetrique-noir-blanc-1.webp"
+    ],
+    "tailles": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "couleurs": [],
+    "disponible": true
+  },
+  {
+    "id": "top-asymetrique-vert",
+    "nom": "Haut asymétrique motif vert",
+    "categorie": "Hauts",
+    "prix": 3500,
+    "offre": "lot-hauts",
+    "description": "Haut une épaule à motif graphique vert, avec capuche.",
+    "images": [
+      "/products/top-asymetrique-vert-1.webp"
+    ],
+    "tailles": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "couleurs": [],
+    "disponible": true
+  }
+]

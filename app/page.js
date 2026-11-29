@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { FiClock, FiTruck, FiShield } from "react-icons/fi";
+import { FiClock, FiTruck, FiShield, FiTag } from "react-icons/fi";
 import { FaWhatsapp } from "react-icons/fa";
 import boutique from "@/data/boutique.json";
 import produits from "@/data/vetements.json";
@@ -46,6 +46,9 @@ export default function Home() {
               <li><FiTruck aria-hidden="true" /> Livraison en {boutique.delaiLivraison}</li>
               <li><FiClock aria-hidden="true" /> {boutique.disponibilite}</li>
               <li><FiShield aria-hidden="true" /> Commande validée par dépôt</li>
+              {boutique.offres?.map((o) => (
+                <li key={o.id}><FiTag aria-hidden="true" /> {o.libelle}</li>
+              ))}
             </ul>
           </div>
           <Wave className={styles.waveBottom} />
@@ -71,7 +74,7 @@ export default function Home() {
             </li>
             <li>
               <h3>Recevez en {boutique.delaiLivraison}</h3>
-              <p>Notre livreur ou Yango vous apporte votre commande à l’adresse indiquée.</p>
+              <p>Notre livreur ou Yango (au choix de la boutique) vous apporte votre commande à l’adresse indiquée.</p>
             </li>
           </ol>
         </section>
@@ -79,7 +82,7 @@ export default function Home() {
         <section id="livraison" className={`${styles.section} ${styles.deliv}`}>
           <h2>Frais de livraison</h2>
           <p className={styles.lead}>
-            Livraison en {boutique.delaiLivraison}, par notre livreur ou par Yango. Les frais s’ajoutent au total de vos articles.
+            Livraison en {boutique.delaiLivraison}, par notre livreur ou par Yango selon la commande : la boutique vous confirme le mode sur WhatsApp. Les frais s’ajoutent au total de vos articles.
           </p>
           <table className={styles.table}>
             <caption className="sr">Frais de livraison par zone</caption>

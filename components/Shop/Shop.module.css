@@ -11,8 +11,11 @@
 
 .grid { list-style: none; margin: 0; padding: 0; display: grid; gap: 20px; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
 .card { height: 100%; background: var(--paper); border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column; }
-.media { position: relative; aspect-ratio: 3 / 4; background: var(--sand-deep); }
-.media img { object-fit: cover; }
+.media { position: relative; aspect-ratio: 3 / 4; overflow: hidden; background: var(--sand-deep); }
+.media img { object-fit: cover; object-position: center 25%; }
+.zoomBtn { position: absolute; inset: 0; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; }
+.more { position: absolute; left: 10px; bottom: 10px; padding: 3px 10px; border-radius: 999px; background: rgba(31,18,25,.75); color: #fff; font-size: .8rem; }
+.badge { position: absolute; top: 10px; left: 10px; max-width: calc(100% - 20px); padding: 5px 12px; border-radius: 999px; background: var(--neon); color: var(--ink); font-size: .85rem; font-weight: 700; }
 .ph { position: absolute; inset: 0; background: linear-gradient(160deg, var(--sand-deep), var(--rose)); opacity: 0.5; }
 .cardBody { padding: 16px; display: grid; gap: 10px; flex: 1; align-content: start; }
 .cardBody h3 { font-size: 1.4rem; }
@@ -51,7 +54,7 @@
 .qty output { min-width: 22px; text-align: center; font-weight: 600; }
 
 .field { display: grid; gap: 6px; }
-.field label { font-weight: 600; font-size: 0.92rem; }
+.field label, .label { font-weight: 600; font-size: 0.92rem; }
 .field [aria-invalid="true"] { border-color: #b3261e; }
 .error { color: #b3261e; font-size: 0.88rem; }
 .ok { color: #1d6b3a; font-weight: 600; }
@@ -68,3 +71,29 @@
   background: #128c4a; color: #fff; font-weight: 700; text-decoration: none;
 }
 .waBtn:hover { background: #0f7a40; }
+
+.tip { padding: 10px 14px; border-radius: 10px; background: #fff3d9; border: 1px solid var(--neon); font-size: .92rem; }
+.promo { color: #1d6b3a; font-weight: 600; }
+
+.lightbox { position: fixed; inset: 0; z-index: 70; display: grid; place-items: center; padding: 16px; background: rgba(31, 18, 25, 0.8); }
+.lbBox { position: relative; width: min(480px, 100%); max-height: 100%; overflow-y: auto; display: grid; gap: 12px; padding: 12px; border-radius: var(--radius); background: var(--sand); }
+.lbBox > .iconBtn { position: absolute; top: 20px; right: 20px; z-index: 2; background: var(--sand); }
+.lbImg { position: relative; aspect-ratio: 9 / 16; max-height: 72vh; width: 100%; border-radius: 10px; overflow: hidden; background: var(--sand-deep); }
+.lbImg img { object-fit: contain; }
+.lbBox p { font-weight: 600; text-align: center; }
+.thumbs { display: flex; gap: 8px; justify-content: center; }
+.thumbs button { padding: 0; border: 2px solid transparent; border-radius: 8px; overflow: hidden; background: none; }
+.thumbs button[aria-current="true"] { border-color: var(--plum); }
+
+.ghostBtn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 18px; border: 1.5px solid var(--plum); border-radius: 10px; background: transparent; color: var(--plum); font-weight: 600; }
+.ghostBtn:hover:not(:disabled) { background: rgba(90, 27, 59, 0.08); }
+.ghostBtn:disabled { opacity: .6; cursor: progress; }
+.geoBox { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; padding: 10px 14px; border-radius: 10px; background: #e6f4ea; }
+.geoBox a { color: var(--plum); font-weight: 600; }
+.linkBtn { border: 0; background: none; padding: 6px 0; color: #b3261e; text-decoration: underline; }
+
+.invBtn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 52px; padding: 0 24px; border: 0; border-radius: 999px; background: var(--plum); color: #fff; font-weight: 700; }
+.invBtn:hover { background: var(--plum-soft); }
+
+.errorBox { padding: 10px 14px; border-radius: 10px; background: #fde8e6; border: 1px solid #b3261e; color: #8c1d18; font-weight: 600; font-size: .92rem; }
+.field input[aria-invalid="true"] { background: #fff5f4; }
