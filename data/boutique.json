@@ -1,0 +1,29 @@
+{
+  "nom": "TOUJOURS CHIC BOUTIQUE",
+  "nomCourt": "Toujours Chic",
+  "slogan": "Mode femme, livrée chez vous en 48 h.",
+  "description": "Toujours Chic Boutique, boutique en ligne de vêtements pour femmes à Abidjan. Commandez sur WhatsApp, livraison en 48 h par livreur ou Yango.",
+  "url": "https://toujours-chic.vercel.app",
+  "ville": "Abidjan, Côte d'Ivoire",
+  "lieu": "Boutique en ligne",
+  "whatsapp": "2250566287324",
+  "telephoneAffiche": "05 66 28 73 24",
+  "telephoneLien": "+2250566287324",
+  "disponibilite": "7j/7, 24h/24",
+  "depotValidation": 2000,
+  "delaiLivraison": "48 h",
+  "paiements": [
+    { "nom": "Wave", "numero": "05 66 28 73 24" },
+    { "nom": "Orange Money", "numero": "07 77 15 32 75" }
+  ],
+  "livraisonModes": ["Livreur", "Yango"],
+  "zones": [
+    { "nom": "Abidjan (autres communes)", "frais": 1500 },
+    { "nom": "Songon", "frais": 2000 },
+    { "nom": "Bingerville", "frais": 2000 },
+    { "nom": "Anyama", "frais": 2000 },
+    { "nom": "Ebimpé", "frais": 2000 },
+    { "nom": "Grand-Bassam", "frais": 2500 }
+  ],
+  "categories": ["Robes", "Ensembles", "Hauts", "Jupes & pantalons", "Accessoires"]
+}
