@@ -195,7 +195,7 @@ export default function Shop({ boutique, produits }) {
       ) : (
         <ul className={styles.grid}>
           {visibles.map((p, i) => (
-            <li key={p.id}><ProductCard p={p} onAdd={add} offres={boutique.offres} onZoom={setZoom} eager={i < 4} /></li>
+            <li key={p.id}><ProductCard p={p} onAdd={add} offres={boutique.offres} onZoom={(prod, idx) => setZoom({ p: prod, i: idx })} eager={i < 4} /></li>
           ))}
         </ul>
       )}
@@ -336,13 +336,13 @@ export default function Shop({ boutique, produits }) {
           </aside>
         </div>
       )}
-      {zoom && <Gallery produit={zoom} onClose={() => setZoom(null)} />}
+      {zoom && <Gallery produit={zoom.p} depart={zoom.i} onClose={() => setZoom(null)} />}
     </section>
   );
 }
 
-function Gallery({ produit, onClose }) {
-  const [i, setI] = useState(0);
+function Gallery({ produit, depart = 0, onClose }) {
+  const [i, setI] = useState(depart);
   const ref = useRef(null);
   const imgs = produit.images ?? [];
   useEffect(() => {
@@ -392,14 +392,16 @@ function ProductCard({ p, onAdd, offres, onZoom, eager }) {
   const [couleur, setCouleur] = useState("");
   const dispo = p.disponible !== false;
   const manque = (p.tailles?.length && !taille) || (p.couleurs?.length && !couleur);
-  const img = Array.isArray(p.images) ? p.images[0] : null;
+  // Si une couleur est choisie et qu'une photo lui est associée, on affiche cette photo.
+  const img = (couleur && p.imagesCouleurs?.[couleur]) || (Array.isArray(p.images) ? p.images[0] : null);
+  const imgIndex = Math.max(0, Array.isArray(p.images) ? p.images.indexOf(img) : 0);
   const offre = offres?.find((o) => o.id === p.offre);
 
   return (
     <article className={styles.card}>
       <div className={styles.media}>
         {img ? (
-          <button type="button" className={styles.zoomBtn} onClick={() => onZoom(p)} aria-label={`Agrandir la photo : ${p.nom}`}>
+          <button type="button" className={styles.zoomBtn} onClick={() => onZoom(p, imgIndex)} aria-label={`Agrandir la photo : ${p.nom}`}>
             <Image src={img} alt={p.nom} fill sizes="(max-width: 600px) 50vw, 25vw" loading={eager ? "eager" : "lazy"} />
             {p.images.length > 1 && <span className={styles.more}>{p.images.length} photos</span>}
           </button>

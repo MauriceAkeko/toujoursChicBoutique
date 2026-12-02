@@ -1,38 +1,27 @@
 [
   {
-    "id": "ensemble-pois-blanc",
-    "nom": "Ensemble haut croisé et pantalon large à pois blanc",
+    "id": "ensemble-pois",
+    "nom": "Ensemble haut croisé et pantalon large à pois",
     "categorie": "Ensembles",
     "prix": 10000,
     "nouveau": true,
-    "description": "Haut croisé à manches courtes, pantalon large blanc à pois noirs.",
-    "images": ["/products/ensemble-pois-blanc-1.webp"],
+    "description": "Haut croisé à manches courtes, pantalon large à pois. Plusieurs coloris au choix.",
+    "images": [
+      "/products/ensemble-pois-blanc-1.webp",
+      "/products/ensemble-pois-marron-1.webp",
+      "/products/ensemble-pois-rouge-1.webp",
+      "/products/ensemble-pois-blanc-rouge-1.webp",
+      "/products/ensemble-pois-noir-1.webp"
+    ],
+    "imagesCouleurs": {
+      "Blanc pois noirs": "/products/ensemble-pois-blanc-1.webp",
+      "Marron": "/products/ensemble-pois-marron-1.webp",
+      "Rouge": "/products/ensemble-pois-rouge-1.webp",
+      "Blanc pois rouges": "/products/ensemble-pois-blanc-rouge-1.webp",
+      "Noir": "/products/ensemble-pois-noir-1.webp"
+    },
     "tailles": ["S", "M", "L", "XL", "2XL", "3XL"],
-    "couleurs": [],
-    "disponible": true
-  },
-  {
-    "id": "ensemble-pois-marron",
-    "nom": "Ensemble haut croisé et pantalon large à pois marron",
-    "categorie": "Ensembles",
-    "prix": 10000,
-    "nouveau": true,
-    "description": "Haut croisé à manches courtes, pantalon large marron à pois blancs.",
-    "images": ["/products/ensemble-pois-marron-1.webp"],
-    "tailles": ["S", "M", "L", "XL", "2XL", "3XL"],
-    "couleurs": [],
-    "disponible": true
-  },
-  {
-    "id": "ensemble-pois-rouge",
-    "nom": "Ensemble haut croisé et pantalon large à pois rouge",
-    "categorie": "Ensembles",
-    "prix": 10000,
-    "nouveau": true,
-    "description": "Haut croisé à manches courtes, pantalon large rouge à pois blancs.",
-    "images": ["/products/ensemble-pois-rouge-1.webp"],
-    "tailles": ["S", "M", "L", "XL", "2XL", "3XL"],
-    "couleurs": [],
+    "couleurs": ["Blanc pois noirs", "Marron", "Rouge", "Blanc pois rouges", "Noir"],
     "disponible": true
   },
   {
@@ -110,10 +99,7 @@
     "categorie": "Hauts",
     "prix": 3000,
     "description": "Haut à imprimé léopard et manches longues.",
-    "images": [
-      "/products/top-leopard-1.webp",
-      "/products/top-leopard-2.webp"
-    ],
+    "images": ["/products/top-leopard-1.webp", "/products/top-leopard-2.webp"],
     "tailles": ["S", "M", "L", "XL", "2XL", "3XL"],
     "couleurs": [],
     "disponible": true
@@ -173,10 +159,7 @@
     "prix": 3500,
     "offre": "lot-hauts",
     "description": "Haut fleuri à col licou noué, dos ouvert.",
-    "images": [
-      "/products/top-fleuri-licou-1.webp",
-      "/products/top-fleuri-licou-2.webp"
-    ],
+    "images": ["/products/top-fleuri-licou-1.webp", "/products/top-fleuri-licou-2.webp"],
     "tailles": [],
     "couleurs": [],
     "disponible": true
