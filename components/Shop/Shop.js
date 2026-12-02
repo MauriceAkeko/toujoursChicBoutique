@@ -407,6 +407,7 @@ function ProductCard({ p, onAdd, offres, onZoom, eager }) {
           <div className={styles.ph} aria-hidden="true" />
         )}
         {offre && <span className={styles.badge}>{offre.libelle}</span>}
+        {p.nouveau && <span className={styles.badgeNew}>Nouveau</span>}
       </div>
       <div className={styles.cardBody}>
         <h3>{p.nom}</h3>
