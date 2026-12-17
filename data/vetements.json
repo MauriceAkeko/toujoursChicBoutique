@@ -1,10 +1,64 @@
 [
   {
+    "id": "ensemble-jupe-bouffante",
+    "nom": "Ensemble haut côtelé et jupe bouffante",
+    "categorie": "Ensembles",
+    "prix": 8000,
+    "nouveau": true,
+    "description": "Ensemble haut côtelé col carré et jupe bouffante à taille élastique, disponible de la taille S à 3XL. Plusieurs coloris au choix. La jupe simple est à 5000 F et le haut simple à 3000 F.",
+    "images": [
+      "/products/ensemble-jupe-bouffante-noir-1.webp",
+      "/products/ensemble-jupe-bouffante-leopard-1.webp",
+      "/products/ensemble-jupe-bouffante-rose-1.webp",
+      "/products/ensemble-jupe-bouffante-marron-1.webp",
+      "/products/ensemble-jupe-bouffante-pois-noir-1.webp",
+      "/products/ensemble-jupe-bouffante-bleu-1.webp",
+      "/products/ensemble-jupe-bouffante-pois-rouge-1.webp"
+    ],
+    "imagesCouleurs": {
+      "Noir": "/products/ensemble-jupe-bouffante-noir-1.webp",
+      "Léopard noir et blanc": "/products/ensemble-jupe-bouffante-leopard-1.webp",
+      "Rose": "/products/ensemble-jupe-bouffante-rose-1.webp",
+      "Marron": "/products/ensemble-jupe-bouffante-marron-1.webp",
+      "Noir pois blancs": "/products/ensemble-jupe-bouffante-pois-noir-1.webp",
+      "Bleu roi": "/products/ensemble-jupe-bouffante-bleu-1.webp",
+      "Blanc pois rouges": "/products/ensemble-jupe-bouffante-pois-rouge-1.webp"
+    },
+    "tailles": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "couleurs": [
+      "Noir",
+      "Léopard noir et blanc",
+      "Rose",
+      "Marron",
+      "Noir pois blancs",
+      "Bleu roi",
+      "Blanc pois rouges"
+    ],
+    "disponible": true,
+    "options": [
+      {
+        "nom": "Jupe simple",
+        "prix": 5000
+      },
+      {
+        "nom": "Haut simple",
+        "prix": 3000
+      }
+    ]
+  },
+  {
     "id": "ensemble-pois",
     "nom": "Ensemble haut croisé et pantalon large à pois",
     "categorie": "Ensembles",
     "prix": 10000,
-    "nouveau": true,
+    "nouveau": false,
     "description": "Haut croisé à manches courtes, pantalon large à pois. Plusieurs coloris au choix.",
     "images": [
       "/products/ensemble-pois-blanc-1.webp",
@@ -20,8 +74,21 @@
       "Blanc pois rouges": "/products/ensemble-pois-blanc-rouge-1.webp",
       "Noir": "/products/ensemble-pois-noir-1.webp"
     },
-    "tailles": ["S", "M", "L", "XL", "2XL", "3XL"],
-    "couleurs": ["Blanc pois noirs", "Marron", "Rouge", "Blanc pois rouges", "Noir"],
+    "tailles": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "couleurs": [
+      "Blanc pois noirs",
+      "Marron",
+      "Rouge",
+      "Blanc pois rouges",
+      "Noir"
+    ],
     "disponible": true
   },
   {
@@ -30,7 +97,9 @@
     "categorie": "Ensembles",
     "prix": 10000,
     "description": "Haut à manches longues évasées, pantalon large fuchsia.",
-    "images": ["/products/ensemble-flammes-fuchsia-1.webp"],
+    "images": [
+      "/products/ensemble-flammes-fuchsia-1.webp"
+    ],
     "tailles": [],
     "couleurs": [],
     "disponible": true
@@ -41,8 +110,17 @@
     "categorie": "Ensembles",
     "prix": 10000,
     "description": "Haut à manches longues évasées, pantalon large orange.",
-    "images": ["/products/ensemble-flammes-orange-1.webp"],
-    "tailles": ["S", "M", "L", "XL", "2XL", "3XL"],
+    "images": [
+      "/products/ensemble-flammes-orange-1.webp"
+    ],
+    "tailles": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
     "couleurs": [],
     "disponible": true
   },
@@ -52,8 +130,16 @@
     "categorie": "Ensembles",
     "prix": 10000,
     "description": "Haut à motif flammes vertes, pantalon large olive.",
-    "images": ["/products/ensemble-olive-1.webp"],
-    "tailles": ["S", "M", "L", "XL", "2XL"],
+    "images": [
+      "/products/ensemble-olive-1.webp"
+    ],
+    "tailles": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
     "couleurs": [],
     "disponible": true
   },
@@ -63,8 +149,15 @@
     "categorie": "Ensembles",
     "prix": 10000,
     "description": "Chemise à col noué, pantalon large terracotta.",
-    "images": ["/products/ensemble-terracotta-1.webp"],
-    "tailles": ["S", "M", "L", "XL"],
+    "images": [
+      "/products/ensemble-terracotta-1.webp"
+    ],
+    "tailles": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "couleurs": [],
     "disponible": true
   },
@@ -78,7 +171,14 @@
       "/products/ensemble-leopard-dore-1.webp",
       "/products/ensemble-leopard-dore-2.webp"
     ],
-    "tailles": ["S", "M", "L", "XL", "2XL", "3XL"],
+    "tailles": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
     "couleurs": [],
     "disponible": true
   },
@@ -88,8 +188,16 @@
     "categorie": "Ensembles",
     "prix": 9000,
     "description": "Haut épaules dénudées à volants, pantalon blanc.",
-    "images": ["/products/ensemble-volants-blanc-1.webp"],
-    "tailles": ["S", "M", "L", "XL", "2XL"],
+    "images": [
+      "/products/ensemble-volants-blanc-1.webp"
+    ],
+    "tailles": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
     "couleurs": [],
     "disponible": true
   },
@@ -99,8 +207,18 @@
     "categorie": "Hauts",
     "prix": 3000,
     "description": "Haut à imprimé léopard et manches longues.",
-    "images": ["/products/top-leopard-1.webp", "/products/top-leopard-2.webp"],
-    "tailles": ["S", "M", "L", "XL", "2XL", "3XL"],
+    "images": [
+      "/products/top-leopard-1.webp",
+      "/products/top-leopard-2.webp"
+    ],
+    "tailles": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
     "couleurs": [],
     "disponible": true
   },
@@ -111,7 +229,9 @@
     "prix": 3500,
     "offre": "lot-hauts",
     "description": "Haut à motif flammes, manches évasées avec revers orange.",
-    "images": ["/products/top-flammes-orange-1.webp"],
+    "images": [
+      "/products/top-flammes-orange-1.webp"
+    ],
     "tailles": [],
     "couleurs": [],
     "disponible": true
@@ -123,7 +243,9 @@
     "prix": 3500,
     "offre": "lot-hauts",
     "description": "Haut à motif flammes, manches évasées avec revers rose.",
-    "images": ["/products/top-flammes-bordeaux-1.webp"],
+    "images": [
+      "/products/top-flammes-bordeaux-1.webp"
+    ],
     "tailles": [],
     "couleurs": [],
     "disponible": true
@@ -135,7 +257,9 @@
     "prix": 3500,
     "offre": "lot-hauts",
     "description": "Haut à motif flammes bleu et or, revers bleu roi.",
-    "images": ["/products/top-flammes-bleu-1.webp"],
+    "images": [
+      "/products/top-flammes-bleu-1.webp"
+    ],
     "tailles": [],
     "couleurs": [],
     "disponible": true
@@ -147,7 +271,9 @@
     "prix": 3500,
     "offre": "lot-hauts",
     "description": "Haut à motif flammes vertes, revers vert anis.",
-    "images": ["/products/top-flammes-vert-1.webp"],
+    "images": [
+      "/products/top-flammes-vert-1.webp"
+    ],
     "tailles": [],
     "couleurs": [],
     "disponible": true
@@ -159,7 +285,10 @@
     "prix": 3500,
     "offre": "lot-hauts",
     "description": "Haut fleuri à col licou noué, dos ouvert.",
-    "images": ["/products/top-fleuri-licou-1.webp", "/products/top-fleuri-licou-2.webp"],
+    "images": [
+      "/products/top-fleuri-licou-1.webp",
+      "/products/top-fleuri-licou-2.webp"
+    ],
     "tailles": [],
     "couleurs": [],
     "disponible": true
@@ -171,8 +300,16 @@
     "prix": 3500,
     "offre": "lot-hauts",
     "description": "Haut une épaule à motif feuilles, avec capuche.",
-    "images": ["/products/top-asymetrique-noir-blanc-1.webp"],
-    "tailles": ["S", "M", "L", "XL", "2XL"],
+    "images": [
+      "/products/top-asymetrique-noir-blanc-1.webp"
+    ],
+    "tailles": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
     "couleurs": [],
     "disponible": true
   },
@@ -183,8 +320,16 @@
     "prix": 3500,
     "offre": "lot-hauts",
     "description": "Haut une épaule à motif graphique vert, avec capuche.",
-    "images": ["/products/top-asymetrique-vert-1.webp"],
-    "tailles": ["S", "M", "L", "XL", "2XL"],
+    "images": [
+      "/products/top-asymetrique-vert-1.webp"
+    ],
+    "tailles": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
     "couleurs": [],
     "disponible": false
   }
