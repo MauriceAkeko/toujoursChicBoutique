@@ -1,5 +1,27 @@
 [
   {
+    "id": "tenue-rouge-asymetrique",
+    "nom": "Tenue rouge asymétrique longue froncée",
+    "categorie": "Ensembles",
+    "prix": 9000,
+    "nouveau": true,
+    "description": "Tenue rouge longue ajustée, haut asymétrique à manches courtes et jupe froncée sur le côté. Disponible de la taille S à 2XL.",
+    "images": [
+      "/products/tenue-rouge-asymetrique-1.webp",
+      "/products/tenue-rouge-asymetrique-2.webp",
+      "/products/tenue-rouge-asymetrique-3.webp"
+    ],
+    "tailles": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "couleurs": [],
+    "disponible": true
+  },
+  {
     "id": "ensemble-jupe-bouffante",
     "nom": "Ensemble haut côtelé et jupe bouffante",
     "categorie": "Ensembles",
