@@ -1,5 +1,29 @@
 [
   {
+    "id": "ensemble-jupe-feuilles-noir",
+    "nom": "Ensemble haut noir et jupe moulante feuilles noir et blanc",
+    "categorie": "Ensembles",
+    "prix": 8000,
+    "nouveau": true,
+    "description": "Ensemble 2 pièces : haut noir col montant, épaules dénudées et manches longues bouffantes, avec jupe moulante à motif feuilles noir et blanc. Disponible immédiatement, de la taille S à 3XL",
+      "/products/ensemble-jupe-feuilles-noir-1.webp",
+      "/products/ensemble-jupe-feuilles-noir-2.webp",
+      "/products/ensemble-jupe-feuilles-noir-3.webp",
+      "/products/ensemble-jupe-feuilles-noir-4.webp",
+      "/products/ensemble-jupe-feuilles-noir-5.webp"
+    ],
+    "tailles": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "couleurs": [],
+    "disponible": true
+  },
+  {
     "id": "tenue-rouge-asymetrique",
     "nom": "Tenue rouge asymétrique longue froncée",
     "categorie": "Ensembles",
