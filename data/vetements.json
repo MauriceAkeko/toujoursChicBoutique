@@ -5,7 +5,8 @@
     "categorie": "Ensembles",
     "prix": 8000,
     "nouveau": true,
-    "description": "Ensemble 2 pièces : haut noir col montant, épaules dénudées et manches longues bouffantes, avec jupe moulante à motif feuilles noir et blanc. Disponible immédiatement, de la taille S à 3XL",
+    "description": "Ensemble 2 pièces : haut noir col montant, épaules dénudées et manches longues bouffantes, avec jupe moulante à motif feuilles noir et blanc. Disponible immédiatement, de la taille S à 3XL.",
+    "images": [
       "/products/ensemble-jupe-feuilles-noir-1.webp",
       "/products/ensemble-jupe-feuilles-noir-2.webp",
       "/products/ensemble-jupe-feuilles-noir-3.webp",
@@ -50,7 +51,7 @@
     "nom": "Ensemble haut côtelé et jupe bouffante",
     "categorie": "Ensembles",
     "prix": 8000,
-    "nouveau": true,
+    "nouveau": false,
     "description": "Ensemble haut côtelé col carré et jupe bouffante à taille élastique, disponible de la taille S à 3XL. Plusieurs coloris au choix. La jupe simple est à 5000 F et le haut simple à 3000 F.",
     "images": [
       "/products/ensemble-jupe-bouffante-noir-1.webp",
